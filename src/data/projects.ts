@@ -25,7 +25,7 @@ const allProjects: Project[] = [
     name: "Redragon",
     role: "Graphic · Web Design · Social Media",
     timeline: "2 years",
-    year: "2024 - present",
+    year: "2024 - 2026",
     team: "Marketing",
     image: redragonCard,
     href: "https://www.redragon.site/",
